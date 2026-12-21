@@ -78,6 +78,9 @@ def validate(text):
     # Revision lock (in-window): the timed shake and the weekly
     # rhythm are stated, so no step is left to guesswork (crit. 4/5).
     assert "30 seconds" in text and "once a day" in text
+    # Second revision: the batch strength is stated exactly once,
+    # so the recipe never contradicts itself (criterion 5).
+    assert text.count("30%") == 1
     return text
 
 
