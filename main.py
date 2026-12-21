@@ -75,6 +75,9 @@ def validate(text):
     assert "19.0 g" in text and "41.0 g" in text and "60 g" in text
     # Criterion 4: curing time and patch test are stated.
     assert "4 weeks" in text and "patch-test" in text and "24 hours" in text
+    # Revision lock (in-window): the timed shake and the weekly
+    # rhythm are stated, so no step is left to guesswork (crit. 4/5).
+    assert "30 seconds" in text and "once a day" in text
     return text
 
 
